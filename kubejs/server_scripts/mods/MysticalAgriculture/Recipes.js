@@ -161,6 +161,14 @@ ServerEvents.recipes(allthemods => {
         A: 'mysticalagriculture:unexplored_wood_essence'
     }).id('allthemods:essence/regions_unexplored/willow_log')
 
+    // Tier-3 Ingots
+    allthemods.shaped('4x silentgear:azure_silver_ingot', ['EEE', 'E E', 'EEE'], {
+        E: 'mysticalagriculture:azure_silver_essence'
+    }).id('allthemods:essence/silentgear/azure_silver_ingot')
+    allthemods.shaped('4x silentgear:crimson_iron_ingot', ['EEE', 'E E', 'EEE'], {
+        E: 'mysticalagriculture:crimson_iron_essence'
+    }).id('allthemods:essence/silentgear/crimson_iron_ingot')
+
     //Xychorium Gems
     allthemods.shaped('5x xycraft_world:xychorium_gem_light',
         ['XX ',
